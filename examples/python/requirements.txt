@@ -1,0 +1,2 @@
+# Zero third-party dependencies required (uses Python 3 standard library).
+# Optional: apify-client>=1.8.0
