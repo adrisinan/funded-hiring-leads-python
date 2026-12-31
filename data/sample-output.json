@@ -1,0 +1,45 @@
+[
+  {
+    "companyName": "Example Security, Inc. (illustrative fixture)",
+    "accessionNumber": "0001234567-26-000001",
+    "filingDate": "2026-12-03",
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1234567/000123456726000001-index.htm",
+    "amountSoldUsd": 5500000,
+    "state": "CA",
+    "ats": {
+      "provider": "greenhouse",
+      "slug": "example-security",
+      "boardUrl": "https://boards.greenhouse.io/example-security",
+      "confidence": "high",
+      "matchEvidence": "board-name"
+    },
+    "openRoles": 3,
+    "gtmRoles": 2,
+    "matchedRoles": [
+      "Senior Software Engineer"
+    ],
+    "sampleRoles": [
+      {
+        "title": "Account Executive",
+        "department": "Sales",
+        "url": "https://boards.greenhouse.io/example-security/jobs/1001"
+      }
+    ],
+    "domain": "example-security.invalid",
+    "techStack": [
+      "Stripe",
+      "HubSpot"
+    ],
+    "signalScore": 48,
+    "scoreBreakdown": {
+      "recency": 18,
+      "roundSize": 13,
+      "hiringVolume": 2,
+      "gtmHiring": 8,
+      "roleMatches": 7
+    },
+    "whyNow": "Raised $5.5M (Form D 2026-12-03) · 3 open roles (2 sales) · uses Stripe, HubSpot",
+    "isNew": true,
+    "openRolesDelta": null
+  }
+]
