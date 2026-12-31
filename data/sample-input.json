@@ -1,0 +1,13 @@
+{
+  "lookbackDays": 14,
+  "industryGroups": [
+    "Technology"
+  ],
+  "minRaisedUsd": 1000000,
+  "maxFilingsToScan": 150,
+  "maxCompanies": 3,
+  "requireHiring": true,
+  "roleKeywords": ["Software Engineer"],
+  "enrichTechStack": true,
+  "onlyNew": true
+}
